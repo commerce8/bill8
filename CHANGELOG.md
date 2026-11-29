@@ -8,7 +8,7 @@
   billing, ledger, webhooks, risk, reporting), eight contract crates, the
   SDK facade, and four apps designed against the Sentin8 platform
   patterns (schema-per-service, DBX outbox, Shield policy, FORCE-RLS,
-  cert-bound DCR M2M, RFW admin UI).
+  cert-bound DCR M2M, SDUI admin UI).
 - **Implementation pass**: all 17 Rust crates implemented and green -
   `cargo build --workspace` exits 0 with 0 warnings in bill8 crates;
   81 tests passing (contracts round-trips, the fail-closed risk engine,
@@ -51,7 +51,7 @@
   uniform error envelope, cursor pagination, header conventions;
   re-exported as `bill8::wire`.
 - **Apps**: all four Flutter apps (merchant, checkout, portal, admin
-  RFW host) analyze clean, build for web, and pass their widget tests
+  SDUI host) analyze clean, build for web, and pass their widget tests
   through the shared platform SDK.
 - **E2E**: the Playwright scaffold + core money-flow spec (UI + BFF
   proxy only; CLI-driven global setup, zero SQL).

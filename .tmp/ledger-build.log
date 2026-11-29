@@ -93,7 +93,7 @@
       Adding sentin8-openapi v0.1.0 (https://github.com/Sentin8/sentin8-sdk?tag=sdk-v0.3.0#94c0aeb9)
       Adding sentin8-outbox v0.1.0 (https://github.com/Sentin8/sentin8-sdk?tag=sdk-v0.3.0#94c0aeb9)
       Adding sentin8-registration v0.1.0 (https://github.com/Sentin8/sentin8-sdk?tag=sdk-v0.3.0#94c0aeb9)
-      Adding sentin8-rfw v0.1.0 (https://github.com/Sentin8/sentin8-sdk?tag=sdk-v0.3.0#94c0aeb9)
+      Adding sentin8-sdui v0.1.0 (https://github.com/Sentin8/sentin8-sdk?tag=sdk-v0.3.0#94c0aeb9)
       Adding sentin8-service-discovery v0.1.0 (https://github.com/Sentin8/sentin8-sdk?tag=sdk-v0.3.0#94c0aeb9)
       Adding sentin8-shell v0.1.0 (https://github.com/Sentin8/sentin8-sdk?tag=sdk-v0.3.0#94c0aeb9)
       Adding sentin8-shield v0.1.0 (https://github.com/Sentin8/sentin8-sdk?tag=sdk-v0.3.0#94c0aeb9)
@@ -196,7 +196,7 @@
    Compiling jsonwebtoken v9.3.1
    Compiling sentin8-jwt v0.1.0 (https://github.com/Sentin8/sentin8-sdk?tag=sdk-v0.3.0#94c0aeb9)
    Compiling serde_with v3.24.0
-   Compiling sentin8-rfw v0.1.0 (https://github.com/Sentin8/sentin8-sdk?tag=sdk-v0.3.0#94c0aeb9)
+   Compiling sentin8-sdui v0.1.0 (https://github.com/Sentin8/sentin8-sdk?tag=sdk-v0.3.0#94c0aeb9)
    Compiling lalrpop v0.22.2
    Compiling versions v7.0.0
    Compiling toml v0.8.23
