@@ -3,7 +3,6 @@
 > Secure Post-Quantum-Safe Billing & Payment Platform That Heals and Scales Itself.
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![Built with Rust](https://img.shields.io/badge/Built%20with-Rust-orange.svg)](https://www.rust-lang.org/)
 [![Docs](https://img.shields.io/badge/docs/read-3aa757.svg)](https://bill8.dev/docs/services/listing)
 [![Website](https://img.shields.io/badge/website-bill8.dev-1a73e8.svg)](https://bill8.dev)
 
@@ -16,10 +15,10 @@ Flutter apps that use them.
 
 ## 1. Summary
 
-bill8 is the billing vertical of the Sentin8 platform: eight Rust
+bill8 is the billing vertical of the Sentin8 platform: eight
 services (merchants, payments, checkout, billing, ledger, webhooks, risk,
 reporting) that own the `bill8` PostgreSQL database, eight contract
-crates, a unified Rust SDK facade, and four Flutter apps. It contains no
+crates, a unified SDK facade, and four Flutter apps. It contains no
 platform infrastructure of its own - identity, bus, storage, scheduling,
 workflows, and supervision are consumed from the Sentin8 platform
 services.
@@ -86,15 +85,15 @@ graph TD
 
 | Unit | Kind | Role |
 |---|---|---|
-| `services/merchants` | Rust service | Connected accounts: onboarding, persons, verification, account/login links, external accounts |
-| `services/payments` | Rust service | Core payments: customers, payment methods, intents, charges, refunds, disputes, setup intents, tokens |
-| `services/checkout` | Rust service | Hosted checkout: sessions, payment links, hosted payment pages |
-| `services/billing` | Rust service | Recurring billing: products, prices, subscriptions, invoices, usage records, coupons, credits |
-| `services/ledger` | Rust service | Money engine: balances, balance transactions, payouts, transfers, fee model |
-| `services/webhooks` | Rust service | Event pipeline: event materialization, endpoint management, signed delivery |
-| `services/risk` | Rust service | Fraud prevention: rules, velocity checks, sanctions screening, review queue |
-| `services/reporting` | Rust service | Reporting: report runs, report types, scheduled reports |
-| `crates/*/contracts` | Rust crates | Wire-type DTOs shared by services and SDK |
+| `services/merchants` | Service | Connected accounts: onboarding, persons, verification, account/login links, external accounts |
+| `services/payments` | Service | Core payments: customers, payment methods, intents, charges, refunds, disputes, setup intents, tokens |
+| `services/checkout` | Service | Hosted checkout: sessions, payment links, hosted payment pages |
+| `services/billing` | Service | Recurring billing: products, prices, subscriptions, invoices, usage records, coupons, credits |
+| `services/ledger` | Service | Money engine: balances, balance transactions, payouts, transfers, fee model |
+| `services/webhooks` | Service | Event pipeline: event materialization, endpoint management, signed delivery |
+| `services/risk` | Service | Fraud prevention: rules, velocity checks, sanctions screening, review queue |
+| `services/reporting` | Service | Reporting: report runs, report types, scheduled reports |
+| `crates/*/contracts` | Contract crates | Wire-type DTOs shared by services and SDK |
 | `sdk/rust/bill8` | Rust facade | Unified namespace facade: typed clients + contracts |
 | `apps/{merchant,checkout,portal,admin}` | Flutter apps | Merchant, customer, and staff experiences |
 | `e2e-ts` | Playwright | UI-only end-to-end suite through the BFF proxy |
