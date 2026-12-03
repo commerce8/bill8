@@ -1,6 +1,6 @@
 # bill8 - Business Requirements & Functionality
 
-> Secure Post-Quantum-Safe Billing & Payment Platform That Heals and Scales Itself.
+> Autonomous, Quantum-Safe, Ultra-Low-Latency Billing & Payments
 
 > Audience: product owners, business analysts, and anyone evaluating what
 > the bill8 vertical **does for the business**. For architecture read

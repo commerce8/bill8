@@ -1,6 +1,6 @@
 # bill8 - Detailed Design Document (Vertical)
 
-> Secure Post-Quantum-Safe Billing & Payment Platform That Heals and Scales Itself.
+> Autonomous, Quantum-Safe, Ultra-Low-Latency Billing & Payments
 
 Per-unit DDDs live beside each service/crate
 (`services/{svc}/DESIGN.md`, `crates/*/contracts/README.md`,
