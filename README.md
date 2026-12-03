@@ -173,7 +173,7 @@ graph TD
 
 ## Website
 
-The public website at **bill8.dev** lives in the sibling
+The public website at **[bill8.dev](https://bill8.dev)** lives in the sibling
 `bill8-site` repo - Docusaurus v3 on `@sentin8/site-engine`, with
 product/app/SDK pages and a Reference section harvested at build time
 from these repositories (program design:
