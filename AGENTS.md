@@ -10,7 +10,7 @@
 
 - Domain unit: **vertical**. GitHub org: `commerce8`.
 - Group version: `VERSION` = `1.0.0` (group `CHANGELOG.md` carried).
-- Platform facade: `sentin8` git tag `sdk-v1.1.5`. Group facade: `bill8-sdk`,
+- Platform facade: `sentin8` git tag `sdk-v1.0.6`. Group facade: `bill8-sdk`,
   current tag `bill8-v1.0.1`.
 - Registry: `catalog.json` (group root). No `vertical-registry.json`;
   registration sections come from the binaries' `--print-registration`.
@@ -38,7 +38,7 @@ portal/admin repos ship both a web app and their registration fragments.
 - App repos build through the shared `sentin8/sentin8-flutter` package
   (`path: ../../sentin8/sentin8-flutter` intra-tree reference); apps never
   call backends directly - always `Bff8ApiClient` through Sentin8:BFF.
-- Dependencies: `sentin8` git tag `sdk-v1.1.5`, `bill8` git tag
+- Dependencies: `sentin8` git tag `sdk-v1.0.6`, `bill8` git tag
   `bill8-v1.0.1` - tags only, never path deps or `[patch]` overrides.
 
 ## Registration contract
