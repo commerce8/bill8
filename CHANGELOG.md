@@ -47,7 +47,7 @@
 - **Reporting**: report schedules (per type/period) + the idempotent
   Cron proxy-back tick - one run per period, two fires in one window
   are a no-op.
-- **Wire conventions (WS-4)**: `bill8-wire-contracts` - the
+- **Wire conventions**: `bill8-wire-contracts` - the
   uniform error envelope, cursor pagination, header conventions;
   re-exported as `bill8::wire`.
 - **Apps**: all four Flutter apps (merchant, checkout, portal, admin
